@@ -1,2 +1,0 @@
-# global-bann-bot
-s
